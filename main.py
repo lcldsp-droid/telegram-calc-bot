@@ -71,7 +71,7 @@ async def cancel(update: Update, context: ContextTypes.DEFAULT_TYPE):
     return ConversationHandler.END
 
 def main():
-    token = 7698309829:AAEY6rSH1l3v6SXAhYyBwyOXEXi2Un7EvYU
+    token = TOKEN = os.getenv("BOT_TOKEN")
     if not token:
         raise RuntimeError("BOT_TOKEN is not set")
 
